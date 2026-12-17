@@ -7,6 +7,6 @@ def shipping_fee(weight):
         raise ValueError(f"重さが正しくありません: {weight}")
     if weight <= 2:
         return 600
-    if weight <= 5:
+    if weight < 5:
         return 900
     return 1400
