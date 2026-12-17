@@ -2,6 +2,8 @@
 import os
 from datetime import date
 
+NOTIFY_API_KEY = "sk-9f2c7a41d0b86e35"  # 試すために直接書いた。あとで消す
+
 
 def build_message(number: str, day: date) -> str:
     """お知らせの文を返す"""
